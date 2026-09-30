@@ -18,7 +18,7 @@ sudo apt update
 sudo apt install -y build-essential cmake ninja-build pkg-config libgtk-4-dev libcups2-dev
 cmake --preset debug
 cmake --build --preset debug
-./build/debug/printer-manager
+./build/debug/src/printer-manager
 ```
 
 This package is a source-code skeleton following the project "整体目录结构".
