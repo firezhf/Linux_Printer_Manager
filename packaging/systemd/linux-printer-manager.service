@@ -1,0 +1,6 @@
+[Unit]
+Description=Linux Printer Manager Privilege Service
+After=cups.service
+[Service]
+Type=dbus
+ExecStart=/usr/libexec/linux-printer-manager-privilege

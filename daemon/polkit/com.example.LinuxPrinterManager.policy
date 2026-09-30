@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+ <action id="com.example.LinuxPrinterManager.manage-printer">
+  <description>Manage printers for Linux Printer Manager</description>
+  <message>Authentication is required to manage printers.</message>
+  <defaults><allow_any>auth_admin</allow_any><allow_inactive>auth_admin</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+ </action>
+</policyconfig>
