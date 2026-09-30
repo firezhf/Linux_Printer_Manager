@@ -1,12 +1,28 @@
 #pragma once
+
 #include <gtk/gtk.h>
+
 #include "application/application_core.h"
+
+
 namespace lpm::ui {
-class MainWindow {
- GtkWidget* window_{nullptr};
- ApplicationCore& core_;
+
+class MainWindow
+{
+private:
+    GtkWidget* window_ = nullptr;
+    GtkWidget* stack_ = nullptr;
+    GtkWidget* scrolled_window_ = nullptr;
+
+    lpm::ApplicationCore& core_;
+
 public:
- MainWindow(GtkApplication*, ApplicationCore&);
- GtkWidget* widget() const {return window_;}
+    MainWindow(
+        GtkApplication* application,
+        lpm::ApplicationCore& core);
+
+    GtkWidget* widget();
+
 };
+
 }

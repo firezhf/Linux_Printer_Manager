@@ -95,8 +95,6 @@ build src/CMakeFiles/printer-manager.dir/application.cpp.o: CXX_COMPILER__printe
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/application/application_core.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/application/application_core.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/application/application_core.cpp.o.d
@@ -104,8 +102,6 @@ build src/CMakeFiles/printer-manager.dir/application/application_core.cpp.o: CXX
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/application
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/application/driver/driver_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/application/driver/driver_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/application/driver/driver_manager.cpp.o.d
@@ -113,8 +109,6 @@ build src/CMakeFiles/printer-manager.dir/application/driver/driver_manager.cpp.o
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/application/driver
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/application/environment/environment_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/application/environment/environment_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/application/environment/environment_manager.cpp.o.d
@@ -122,8 +116,6 @@ build src/CMakeFiles/printer-manager.dir/application/environment/environment_man
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/application/environment
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/application/log/log_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/application/log/log_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/application/log/log_manager.cpp.o.d
@@ -131,8 +123,6 @@ build src/CMakeFiles/printer-manager.dir/application/log/log_manager.cpp.o: CXX_
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/application/log
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/application/monitor/monitor_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/application/monitor/monitor_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/application/monitor/monitor_manager.cpp.o.d
@@ -140,8 +130,6 @@ build src/CMakeFiles/printer-manager.dir/application/monitor/monitor_manager.cpp
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/application/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/application/printer/printer_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/application/printer/printer_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/application/printer/printer_manager.cpp.o.d
@@ -149,8 +137,6 @@ build src/CMakeFiles/printer-manager.dir/application/printer/printer_manager.cpp
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/application/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/common/logger.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/common/logger.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/common/logger.cpp.o.d
@@ -158,8 +144,6 @@ build src/CMakeFiles/printer-manager.dir/common/logger.cpp.o: CXX_COMPILER__prin
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/common
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/infrastructure/cups/cups_client.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/infrastructure/cups/cups_client.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/infrastructure/cups/cups_client.cpp.o.d
@@ -167,8 +151,6 @@ build src/CMakeFiles/printer-manager.dir/infrastructure/cups/cups_client.cpp.o: 
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/infrastructure/cups
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/infrastructure/package/package_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/infrastructure/package/package_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/infrastructure/package/package_manager.cpp.o.d
@@ -176,8 +158,6 @@ build src/CMakeFiles/printer-manager.dir/infrastructure/package/package_manager.
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/infrastructure/package
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/infrastructure/system/process_runner.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/infrastructure/system/process_runner.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/infrastructure/system/process_runner.cpp.o.d
@@ -185,8 +165,6 @@ build src/CMakeFiles/printer-manager.dir/infrastructure/system/process_runner.cp
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/infrastructure/system
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/infrastructure/system/system_info.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/infrastructure/system/system_info.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/infrastructure/system/system_info.cpp.o.d
@@ -194,8 +172,6 @@ build src/CMakeFiles/printer-manager.dir/infrastructure/system/system_info.cpp.o
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/infrastructure/system
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/main.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/main.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/main.cpp.o.d
@@ -203,8 +179,6 @@ build src/CMakeFiles/printer-manager.dir/main.cpp.o: CXX_COMPILER__printer-manag
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/privilege/dbus_client.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/privilege/dbus_client.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/privilege/dbus_client.cpp.o.d
@@ -212,8 +186,6 @@ build src/CMakeFiles/printer-manager.dir/privilege/dbus_client.cpp.o: CXX_COMPIL
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/privilege
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/privilege/privilege_client.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/privilege/privilege_client.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/privilege/privilege_client.cpp.o.d
@@ -221,8 +193,6 @@ build src/CMakeFiles/printer-manager.dir/privilege/privilege_client.cpp.o: CXX_C
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/privilege
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/common/confirmation_dialog.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/common/confirmation_dialog.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/common/confirmation_dialog.cpp.o.d
@@ -230,8 +200,6 @@ build src/CMakeFiles/printer-manager.dir/ui/common/confirmation_dialog.cpp.o: CX
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/common
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/common/empty_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/common/empty_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/common/empty_view.cpp.o.d
@@ -239,8 +207,6 @@ build src/CMakeFiles/printer-manager.dir/ui/common/empty_view.cpp.o: CXX_COMPILE
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/common
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/common/error_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/common/error_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/common/error_view.cpp.o.d
@@ -248,8 +214,6 @@ build src/CMakeFiles/printer-manager.dir/ui/common/error_view.cpp.o: CXX_COMPILE
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/common
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/common/loading_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/common/loading_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/common/loading_view.cpp.o.d
@@ -257,8 +221,6 @@ build src/CMakeFiles/printer-manager.dir/ui/common/loading_view.cpp.o: CXX_COMPI
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/common
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/driver/driver_controller.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/driver/driver_controller.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/driver/driver_controller.cpp.o.d
@@ -266,8 +228,6 @@ build src/CMakeFiles/printer-manager.dir/ui/driver/driver_controller.cpp.o: CXX_
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/driver
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/driver/driver_install_dialog.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/driver/driver_install_dialog.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/driver/driver_install_dialog.cpp.o.d
@@ -275,8 +235,6 @@ build src/CMakeFiles/printer-manager.dir/ui/driver/driver_install_dialog.cpp.o: 
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/driver
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/driver/driver_row.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/driver/driver_row.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/driver/driver_row.cpp.o.d
@@ -284,8 +242,6 @@ build src/CMakeFiles/printer-manager.dir/ui/driver/driver_row.cpp.o: CXX_COMPILE
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/driver
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/driver/driver_update_dialog.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/driver/driver_update_dialog.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/driver/driver_update_dialog.cpp.o.d
@@ -293,8 +249,6 @@ build src/CMakeFiles/printer-manager.dir/ui/driver/driver_update_dialog.cpp.o: C
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/driver
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/driver/driver_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/driver/driver_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/driver/driver_view.cpp.o.d
@@ -302,8 +256,6 @@ build src/CMakeFiles/printer-manager.dir/ui/driver/driver_view.cpp.o: CXX_COMPIL
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/driver
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/environment/environment_controller.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/environment/environment_controller.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/environment/environment_controller.cpp.o.d
@@ -311,8 +263,6 @@ build src/CMakeFiles/printer-manager.dir/ui/environment/environment_controller.c
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/environment
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/environment/environment_row.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/environment/environment_row.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/environment/environment_row.cpp.o.d
@@ -320,8 +270,6 @@ build src/CMakeFiles/printer-manager.dir/ui/environment/environment_row.cpp.o: C
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/environment
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/environment/environment_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/environment/environment_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/environment/environment_view.cpp.o.d
@@ -329,8 +277,6 @@ build src/CMakeFiles/printer-manager.dir/ui/environment/environment_view.cpp.o: 
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/environment
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/log/log_controller.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/log/log_controller.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/log/log_controller.cpp.o.d
@@ -338,8 +284,6 @@ build src/CMakeFiles/printer-manager.dir/ui/log/log_controller.cpp.o: CXX_COMPIL
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/log
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/log/log_row.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/log/log_row.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/log/log_row.cpp.o.d
@@ -347,8 +291,6 @@ build src/CMakeFiles/printer-manager.dir/ui/log/log_row.cpp.o: CXX_COMPILER__pri
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/log
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/log/log_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/log/log_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/log/log_view.cpp.o.d
@@ -356,8 +298,6 @@ build src/CMakeFiles/printer-manager.dir/ui/log/log_view.cpp.o: CXX_COMPILER__pr
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/log
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/main_window.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/main_window.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/main_window.cpp.o.d
@@ -365,8 +305,6 @@ build src/CMakeFiles/printer-manager.dir/ui/main_window.cpp.o: CXX_COMPILER__pri
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/monitor/job_widget.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/monitor/job_widget.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/monitor/job_widget.cpp.o.d
@@ -374,8 +312,6 @@ build src/CMakeFiles/printer-manager.dir/ui/monitor/job_widget.cpp.o: CXX_COMPIL
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_controller.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/monitor/monitor_controller.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_controller.cpp.o.d
@@ -383,8 +319,6 @@ build src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_controller.cpp.o: CX
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_row.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/monitor/monitor_row.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_row.cpp.o.d
@@ -392,8 +326,6 @@ build src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_row.cpp.o: CXX_COMPI
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/monitor/monitor_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_view.cpp.o.d
@@ -401,8 +333,6 @@ build src/CMakeFiles/printer-manager.dir/ui/monitor/monitor_view.cpp.o: CXX_COMP
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/monitor/status_widget.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/monitor/status_widget.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/monitor/status_widget.cpp.o.d
@@ -410,8 +340,6 @@ build src/CMakeFiles/printer-manager.dir/ui/monitor/status_widget.cpp.o: CXX_COM
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/monitor/supply_widget.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/monitor/supply_widget.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/monitor/supply_widget.cpp.o.d
@@ -419,8 +347,6 @@ build src/CMakeFiles/printer-manager.dir/ui/monitor/supply_widget.cpp.o: CXX_COM
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/monitor
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/notification/notification_manager.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/notification/notification_manager.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/notification/notification_manager.cpp.o.d
@@ -428,8 +354,6 @@ build src/CMakeFiles/printer-manager.dir/ui/notification/notification_manager.cp
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/notification
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/printer/printer_add_dialog.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/printer/printer_add_dialog.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/printer/printer_add_dialog.cpp.o.d
@@ -437,8 +361,6 @@ build src/CMakeFiles/printer-manager.dir/ui/printer/printer_add_dialog.cpp.o: CX
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/printer/printer_controller.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/printer/printer_controller.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/printer/printer_controller.cpp.o.d
@@ -446,8 +368,6 @@ build src/CMakeFiles/printer-manager.dir/ui/printer/printer_controller.cpp.o: CX
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/printer/printer_delete_dialog.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/printer/printer_delete_dialog.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/printer/printer_delete_dialog.cpp.o.d
@@ -455,8 +375,6 @@ build src/CMakeFiles/printer-manager.dir/ui/printer/printer_delete_dialog.cpp.o:
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/printer/printer_properties_dialog.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/printer/printer_properties_dialog.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/printer/printer_properties_dialog.cpp.o.d
@@ -464,8 +382,6 @@ build src/CMakeFiles/printer-manager.dir/ui/printer/printer_properties_dialog.cp
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/printer/printer_row.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/printer/printer_row.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/printer/printer_row.cpp.o.d
@@ -473,8 +389,6 @@ build src/CMakeFiles/printer-manager.dir/ui/printer/printer_row.cpp.o: CXX_COMPI
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 build src/CMakeFiles/printer-manager.dir/ui/printer/printer_view.cpp.o: CXX_COMPILER__printer-manager_unscanned_Debug /home/dev/github/Linux_Printer_Manager/src/ui/printer/printer_view.cpp || cmake_object_order_depends_target_printer-manager
   DEP_FILE = src/CMakeFiles/printer-manager.dir/ui/printer/printer_view.cpp.o.d
@@ -482,8 +396,6 @@ build src/CMakeFiles/printer-manager.dir/ui/printer/printer_view.cpp.o: CXX_COMP
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src -isystem /usr/include/gtk-4.0 -isystem /usr/include/pango-1.0 -isystem /usr/include/glib-2.0 -isystem /usr/lib/x86_64-linux-gnu/glib-2.0/include -isystem /usr/include/harfbuzz -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/libmount -isystem /usr/include/blkid -isystem /usr/include/fribidi -isystem /usr/include/cairo -isystem /usr/include/pixman-1 -isystem /usr/include/gdk-pixbuf-2.0 -isystem /usr/include/webp -isystem /usr/include/graphene-1.0 -isystem /usr/lib/x86_64-linux-gnu/graphene-1.0/include -isystem /usr/include/p11-kit-1
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   OBJECT_FILE_DIR = src/CMakeFiles/printer-manager.dir/ui/printer
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
-  TARGET_PDB = src/printer-manager.pdb
 
 
 # =============================================================================
@@ -499,9 +411,8 @@ build src/printer-manager: CXX_EXECUTABLE_LINKER__printer-manager_Debug src/CMak
   OBJECT_DIR = src/CMakeFiles/printer-manager.dir
   POST_BUILD = :
   PRE_LINK = :
-  TARGET_COMPILE_PDB = src/CMakeFiles/printer-manager.dir/
   TARGET_FILE = src/printer-manager
-  TARGET_PDB = src/printer-manager.pdb
+  TARGET_PDB = printer-manager.dbg
 
 
 #############################################
@@ -558,8 +469,6 @@ build tests/CMakeFiles/lpm_unit_smoke.dir/unit/smoke_test.cpp.o: CXX_COMPILER__l
   INCLUDES = -I/home/dev/github/Linux_Printer_Manager/src
   OBJECT_DIR = tests/CMakeFiles/lpm_unit_smoke.dir
   OBJECT_FILE_DIR = tests/CMakeFiles/lpm_unit_smoke.dir/unit
-  TARGET_COMPILE_PDB = tests/CMakeFiles/lpm_unit_smoke.dir/
-  TARGET_PDB = tests/lpm_unit_smoke.pdb
 
 
 # =============================================================================
@@ -574,9 +483,8 @@ build tests/lpm_unit_smoke: CXX_EXECUTABLE_LINKER__lpm_unit_smoke_Debug tests/CM
   OBJECT_DIR = tests/CMakeFiles/lpm_unit_smoke.dir
   POST_BUILD = :
   PRE_LINK = :
-  TARGET_COMPILE_PDB = tests/CMakeFiles/lpm_unit_smoke.dir/
   TARGET_FILE = tests/lpm_unit_smoke
-  TARGET_PDB = tests/lpm_unit_smoke.pdb
+  TARGET_PDB = lpm_unit_smoke.dbg
 
 
 #############################################
@@ -665,14 +573,14 @@ build /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/cmake.verify
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/cmake.verify_globs | /home/dev/github/Linux_Printer_Manager/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/VerifyGlobs.cmake /home/dev/github/Linux_Printer_Manager/src/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/tests/CMakeLists.txt /usr/share/cmake-3.28/Modules/CMakeCXXCompiler.cmake.in /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeCompilerIdDetection.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompileFeatures.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompiler.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake /usr/share/cmake-3.28/Modules/CMakeFindBinUtils.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeNinjaFindMake.cmake /usr/share/cmake-3.28/Modules/CMakeParseImplicitIncludeInfo.cmake /usr/share/cmake-3.28/Modules/CMakeParseImplicitLinkInfo.cmake /usr/share/cmake-3.28/Modules/CMakeParseLibraryArchitecture.cmake /usr/share/cmake-3.28/Modules/CMakeSystem.cmake.in /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake /usr/share/cmake-3.28/Modules/CMakeTestCompilerCommon.cmake /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/ARMCC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/ARMClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/AppleClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Borland-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompilerInternal.cmake /usr/share/cmake-3.28/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Cray-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/CrayClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Embarcadero-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Fujitsu-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/GHS-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Compiler/HP-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/IAR-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake /usr/share/cmake-3.28/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/MSVC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/NVHPC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/NVIDIA-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/OrangeC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/PGI-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/PathScale-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/SCO-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Tasking-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Watcom-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/XL-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake /usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Determine-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
+build build.ninja: RERUN_CMAKE /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/cmake.verify_globs | /home/dev/github/Linux_Printer_Manager/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/VerifyGlobs.cmake /home/dev/github/Linux_Printer_Manager/src/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/tests/CMakeLists.txt /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /home/dev/github/Linux_Printer_Manager/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/VerifyGlobs.cmake /home/dev/github/Linux_Printer_Manager/src/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/tests/CMakeLists.txt /usr/share/cmake-3.28/Modules/CMakeCXXCompiler.cmake.in /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeCompilerIdDetection.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompileFeatures.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompiler.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake /usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake /usr/share/cmake-3.28/Modules/CMakeFindBinUtils.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeNinjaFindMake.cmake /usr/share/cmake-3.28/Modules/CMakeParseImplicitIncludeInfo.cmake /usr/share/cmake-3.28/Modules/CMakeParseImplicitLinkInfo.cmake /usr/share/cmake-3.28/Modules/CMakeParseLibraryArchitecture.cmake /usr/share/cmake-3.28/Modules/CMakeSystem.cmake.in /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake /usr/share/cmake-3.28/Modules/CMakeTestCompilerCommon.cmake /usr/share/cmake-3.28/Modules/Compiler/ADSP-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/ARMCC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/ARMClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/AppleClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Borland-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Clang-DetermineCompilerInternal.cmake /usr/share/cmake-3.28/Modules/Compiler/Comeau-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Cray-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/CrayClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Embarcadero-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Fujitsu-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/GHS-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-FindBinUtils.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Compiler/HP-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/IAR-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake /usr/share/cmake-3.28/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Intel-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/MSVC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/NVHPC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/NVIDIA-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/OrangeC-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/PGI-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/PathScale-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/SCO-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/TI-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Tasking-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/Watcom-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/XL-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake /usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Determine-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
+build /home/dev/github/Linux_Printer_Manager/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/build/debug/CMakeFiles/VerifyGlobs.cmake /home/dev/github/Linux_Printer_Manager/src/CMakeLists.txt /home/dev/github/Linux_Printer_Manager/tests/CMakeLists.txt /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake /usr/share/cmake-3.28/Modules/FindPackageMessage.cmake /usr/share/cmake-3.28/Modules/FindPkgConfig.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
 
 
 #############################################
