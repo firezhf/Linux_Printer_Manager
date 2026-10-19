@@ -82,10 +82,11 @@ MainWindow::MainWindow(
 
     gtk_stack_set_transition_type(
         GTK_STACK(stack_),
-        GTK_STACK_TRANSITION_TYPE_SLIDE_LEFT_RIGHT);
+        GTK_STACK_TRANSITION_TYPE_SLIDE_UP_DOWN);//GTK_STACK_TRANSITION_TYPE_SLIDE_LEFT_RIGHT
 
 
-    gtk_widget_set_vexpand(
+    //gtk_widget_set_vexpand(
+    gtk_widget_set_hexpand(
         stack_,
         TRUE);
 
